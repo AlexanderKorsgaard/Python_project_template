@@ -1,0 +1,8 @@
+[project]
+name = "python-project-template"
+version = "1.0.0"
+description = "Template for my Python projects."
+authors = [
+    { name = "Alexander Korsgaard" }
+]
+requires-python = ">=3.13"
